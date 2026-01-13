@@ -1,0 +1,13 @@
+{
+  "name": "request-automation",
+  "version": "1.0.0",
+  "description": "Automate 1300+ request processing",
+  "main": "automate-requests.js",
+  "scripts": {
+    "start": "node automate-requests.js",
+    "record": "npx playwright codegen"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}
